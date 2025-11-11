@@ -74,3 +74,121 @@ docker-compose.override.yml
 *.tmp
 
 # package-lock.json
+# =========================
+# 🧩 COMMON
+# =========================
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.orig
+*.tmp
+
+# IDE / Editor
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# 🐍 PYTHON
+# =========================
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+Pipfile.lock
+poetry.lock
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing
+.tox/
+.nox/
+coverage/
+.pytest_cache/
+htmlcov/
+
+# =========================
+# 🟩 NODE.JS
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Optional build output
+dist/
+build/
+
+# =========================
+# ⚙️ .NET / C#
+# =========================
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.user
+*.suo
+*.userprefs
+*.dbmdl
+*.bak
+*.tmp
+*.FileListAbsolute.txt
+
+# Visual Studio
+.vs/
+*.psess
+*.vsp
+*.vspx
+*.vspscc
+*.vssscc
+*.docstates
+
+# NuGet packages
+*.nupkg
+packages/
+.nuget/
+
+# =========================
+# 🧾 OTHER
+# =========================
+# Logs, test outputs
+modbus_server_log.txt
+
+# Ignore local notebooks, temp data
+*.ipynb_checkpoints
+*.csv
+*.json
+*.sqlite3
+*.db
+
+# Backup files
+*~
