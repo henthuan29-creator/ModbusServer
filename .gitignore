@@ -1,0 +1,76 @@
+# Node / npm
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Build / distribution / coverage
+dist/
+build/
+coverage/
+.coverage
+coverage-report/
+
+# Temporary / runtime
+tmp/
+temp/
+.cache/
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.sw?
+*~    # vim/emacs swap backups
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+ENV/
+pip-wheel-metadata/
+pip-log.txt
+
+# Node-RED sensitive files (credentials / backups)
+flows_cred.json
+flows_cred_*.json
+settings_local.js
+data/
+
+# Environment / secrets
+.env
+.env.* 
+secrets/
+*.secret
+*.key
+*.pem
+*.crt
+
+# Docker / container overrides (optional)
+docker-compose.override.yml
+.docker/
+
+# Misc
+*.bak
+*.tmp
+
+# package-lock.json
